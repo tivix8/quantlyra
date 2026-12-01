@@ -1,4 +1,3 @@
-
 import csv
 from pathlib import Path
 
@@ -94,7 +93,7 @@ def load_file(file_path: str | Path) -> SourceFile:
         tables = load_csv(file_path)
         file_format = "csv"
 
-    elif extension in ['.xlsx', '.xls', '.xlsm']:
+    elif extension in ['.xlsx', '.xlsm']:
         tables = load_excel(file_path)
         file_format = "xlsx"
 
